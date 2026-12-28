@@ -73,7 +73,7 @@ Built-in engine with AdGuard and uBlock filters, your own lists and rules, and a
 Video and audio from pages, quality selection, torrents and magnet links. Protected video and YouTube are not supported.
 
 **🏠 Your home page**<br>
-Wallpaper, weather and news widgets, glass-like styles, shortcut looks.
+Wallpaper, weather and news widgets, shortcut looks.
 
 **📰 News feed**<br>
 Over 400 sources for 14 countries, and you can add your own sites.
