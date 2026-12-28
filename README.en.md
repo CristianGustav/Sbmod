@@ -3,8 +3,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/CristianGustav/Sbmod/releases/latest"><img src="https://img.shields.io/github/v/release/CristianGustav/Sbmod?style=for-the-badge&label=version&color=4a6dff&labelColor=17171b" alt="Version"></a>
-  <a href="https://github.com/CristianGustav/Sbmod/releases"><img src="https://img.shields.io/github/downloads/CristianGustav/Sbmod/total?style=for-the-badge&label=downloads&color=8a6bff&labelColor=17171b" alt="Downloads"></a>
   <img src="https://img.shields.io/badge/Android-11%2B-22b8ff?style=for-the-badge&labelColor=17171b" alt="Android 11+">
 </p>
 
